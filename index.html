@@ -1,0 +1,1943 @@
+<!-- Designed & Developed by MK Technologies, A unit of MK Infinites | https://www.mkinfinites.com -->
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="author" content="MK Technologies, A unit of MK Infinites" />
+  <title>Kalpana Yogamove — Balanced Body &amp; Mind | Live Online Yoga</title>
+  <meta name="description" content="Live online yoga classes with Kalpana Yogamove (@kalpanayogamove) via Google Meet. Morning Flow 6:00–6:45 AM & Evening Calm 7:00–7:45 PM (Mon–Fri). Tamil & English." />
+
+  <!-- Google Fonts with graceful serif & sans-serif fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Noto+Sans+Tamil:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              DEFAULT: '#1D3528',
+              deep: '#14261C',
+              card: '#182C22',
+              light: '#223B2D',
+            },
+            gold: {
+              DEFAULT: '#E4B26C',
+              deep: '#D4A15C',
+              soft: '#F0CB92',
+            },
+            cream: '#FAF6F0',
+            sagecream: '#C5D1C8',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Tamil"', 'system-ui', 'sans-serif'],
+            tamil: ['"Noto Sans Tamil"', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            gold: '0 18px 50px -15px rgba(228, 178, 108, 0.28)',
+            sanctuary: '0 25px 60px -15px rgba(0, 0, 0, 0.45)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --forest: #1D3528;
+      --forest-deep: #14261C;
+      --forest-card: #182C22;
+      --forest-logo: #223B2D;
+      --gold: #E4B26C;
+      --gold-deep: #D4A15C;
+      --cream: #FAF6F0;
+      --sage-cream: #C5D1C8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      touch-action: pan-x pan-y;
+      overscroll-behavior-x: none;
+      overflow-x: hidden;
+      width: 100%;
+      max-width: 100vw;
+    }
+
+    body {
+      background-color: var(--forest-deep);
+      color: var(--cream);
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      width: 100%;
+      max-width: 100vw;
+      touch-action: pan-x pan-y;
+      overscroll-behavior-x: none;
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+      margin: 0;
+    }
+
+    /* Prevent iOS Safari auto-zoom on form field focus */
+    input,
+    select,
+    textarea {
+      font-size: 16px !important;
+    }
+
+    /* Fluid responsive typography for mobile, iPad, and desktop */
+    #home h1 {
+      font-size: clamp(3rem, 7vw, 5.5rem);
+    }
+
+    .font-display {
+      font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    }
+
+    /* Sticky glass navigation */
+    .glass-nav {
+      background: rgba(20, 38, 28, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(228, 178, 108, 0.18);
+      padding-top: env(safe-area-inset-top);
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+    }
+
+    .font-display {
+      font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    }
+
+    /* Sticky glass navigation */
+    .glass-nav {
+      background: rgba(20, 38, 28, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(228, 178, 108, 0.18);
+    }
+
+    /* Glass card surfaces */
+    .glass-card {
+      background: linear-gradient(145deg, rgba(34, 59, 45, 0.72), rgba(20, 38, 28, 0.90));
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(228, 178, 108, 0.24);
+    }
+
+    /* Hero radial atmosphere */
+    #home {
+      background: radial-gradient(circle at 68% 46%, #264535 0%, #1D3528 42%, #14261C 100%);
+    }
+
+    /* Subtle grain dot texture */
+    .grain-bg {
+      background-image: radial-gradient(rgba(228, 178, 108, 0.05) 1px, transparent 0);
+      background-size: 28px 28px;
+    }
+
+    /* Primary gold button */
+    .btn-gold {
+      background: linear-gradient(135deg, #E4B26C 0%, #D4A15C 100%);
+      color: #14261C;
+      transition: transform 0.25s ease, box-shadow 0.3s ease, filter 0.25s ease;
+    }
+    .btn-gold:hover {
+      filter: brightness(1.06);
+      box-shadow: 0 12px 28px -8px rgba(228, 178, 108, 0.45);
+      transform: translateY(-1px);
+    }
+
+    /* Smooth 3D tilt hover cards */
+    .tilt-card {
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.25s ease-out, border-color 0.3s ease, box-shadow 0.3s ease;
+      will-change: transform;
+      overflow: hidden;
+    }
+    .tilt-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(228, 178, 108, 0.16), transparent 62%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+    }
+    .tilt-card:hover::before {
+      opacity: 1;
+    }
+    .tilt-card:hover {
+      border-color: rgba(228, 178, 108, 0.58);
+      box-shadow: 0 22px 45px -15px rgba(0, 0, 0, 0.5), 0 0 28px -8px rgba(228, 178, 108, 0.2);
+    }
+    .tilt-inner {
+      transform: translateZ(16px);
+    }
+
+    /* Journey switcher indicator & smooth fade */
+    .journey-tab {
+      position: relative;
+      z-index: 1;
+      transition: color 0.3s ease;
+    }
+    .journey-tab.active {
+      color: #14261C;
+    }
+    #journey-indicator {
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .journey-panel {
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+    .journey-panel.switching {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+
+    /* Breathwork concentric lotus bloom */
+    .lotus-ring {
+      transition: transform 0.15s linear, opacity 0.25s ease;
+      transform-origin: center;
+    }
+    @keyframes ripplePulse {
+      0% { transform: scale(0.8); opacity: 0.5; }
+      100% { transform: scale(1.36); opacity: 0; }
+    }
+    .ripple-ring {
+      position: absolute;
+      inset: 14%;
+      border-radius: 9999px;
+      border: 1px solid rgba(228, 178, 108, 0.38);
+      pointer-events: none;
+      opacity: 0;
+    }
+    .ripple-active .ripple-1 { animation: ripplePulse 4s ease-out infinite; }
+    .ripple-active .ripple-2 { animation: ripplePulse 4s ease-out 1.35s infinite; }
+    .ripple-active .ripple-3 { animation: ripplePulse 4s ease-out 2.7s infinite; }
+
+    /* Modal transitions */
+    .modal-backdrop {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease;
+    }
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .modal-panel {
+      transform: translateY(18px) scale(0.97);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .modal-backdrop.open .modal-panel {
+      transform: translateY(0) scale(1);
+    }
+
+    /* ==================== NEW SCROLL-DRIVEN TRANSITIONS ==================== */
+    /* Top Golden Scroll Progress Rail */
+    #scroll-progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, #D4A15C 0%, #FAF6F0 55%, #E4B26C 100%);
+      box-shadow: 0 0 12px rgba(228, 178, 108, 0.85);
+      z-index: 60;
+      pointer-events: none;
+      transition: width 0.08s linear;
+    }
+
+    /* Floating Right-Edge Section Indicator Dots */
+    .section-dot {
+      transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .section-dot.active {
+      background-color: #E4B26C;
+      transform: scale(1.35);
+      box-shadow: 0 0 10px rgba(228, 178, 108, 0.8);
+    }
+
+    /* Ambient Parallax Aura Orbs */
+    .ambient-orb {
+      position: fixed;
+      border-radius: 9999px;
+      pointer-events: none;
+      z-index: 0;
+      filter: blur(85px);
+      will-change: transform;
+    }
+
+    /* Infinite Horizontal Mantra Marquee Ribbon */
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 28s linear infinite;
+    }
+    .marquee-wrap:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    /* Safe Scroll-Triggered Reveal Choreography */
+    [data-reveal] {
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    [data-reveal].reveal-init {
+      opacity: 0;
+    }
+    [data-reveal="fade-up"].reveal-init { transform: translateY(28px); }
+    [data-reveal="slide-left"].reveal-init { transform: translateX(-28px); }
+    [data-reveal="slide-right"].reveal-init { transform: translateX(28px); }
+    [data-reveal="scale-in"].reveal-init { transform: scale(0.95); }
+    [data-reveal].reveal-visible {
+      opacity: 1 !important;
+      transform: translate3d(0, 0, 0) scale(1) !important;
+    }
+
+    /* Animated Scroll Line for 45-Min Class Flow */
+    #timeline-glow-line {
+      width: 0%;
+      transition: width 0.2s ease-out;
+      box-shadow: 0 0 12px rgba(228, 178, 108, 0.65);
+    }
+    .timeline-node.lit {
+      background-color: #E4B26C !important;
+      color: #14261C !important;
+      box-shadow: 0 0 18px rgba(228, 178, 108, 0.6);
+      transform: scale(1.08);
+    }
+    .timeline-node {
+      transition: background-color 0.35s ease, color 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    /* Active Navbar Link Underline */
+    .nav-link {
+      position: relative;
+      padding-bottom: 4px;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0%;
+      height: 1.5px;
+      background-color: #E4B26C;
+      transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 100%;
+    }
+    .nav-link.active {
+      color: #E4B26C;
+    }
+
+    /* Full-screen Yoga Cursor Canvas (desktop fine pointers only) */
+    #yogaCursorCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 9999;
+      display: none;
+    }
+    @media (pointer: fine) {
+      #yogaCursorCanvas {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-forest-deep">
+
+  <!-- Full-Screen Interactive Yoga Cursor Layer (Desktop only) -->
+  <canvas id="yogaCursorCanvas" aria-hidden="true"></canvas>
+
+  <!-- Top Golden Scroll Progress Rail -->
+  <div id="scroll-progress-bar"></div>
+
+  <!-- Drifting Ambient Background Aura Orbs -->
+  <div id="orb-gold" class="ambient-orb w-80 h-80 sm:w-[28rem] sm:h-[28rem] bg-gold/10 top-1/4 -left-24"></div>
+  <div id="orb-forest" class="ambient-orb w-80 h-80 sm:w-[30rem] sm:h-[30rem] bg-emerald-700/15 bottom-1/4 -right-24"></div>
+
+  <!-- Floating Right-Edge Section Indicator Rail -->
+  <nav id="section-rail" aria-label="Section Indicator" class="hidden md:flex fixed right-4 lg:right-5 top-1/2 -translate-y-1/2 z-40 flex-col gap-3.5 items-center">
+    <a href="#home" data-section="home" title="Home" class="section-dot active w-2.5 h-2.5 rounded-full bg-gold/35 border border-gold/60"></a>
+    <a href="#journey" data-section="journey" title="Journey" class="section-dot w-2.5 h-2.5 rounded-full bg-gold/35 border border-gold/60"></a>
+    <a href="#breathe" data-section="breathe" title="Breathwork" class="section-dot w-2.5 h-2.5 rounded-full bg-gold/35 border border-gold/60"></a>
+    <a href="#schedule" data-section="schedule" title="Schedule" class="section-dot w-2.5 h-2.5 rounded-full bg-gold/35 border border-gold/60"></a>
+    <a href="#connect" data-section="connect" title="Connect" class="section-dot w-2.5 h-2.5 rounded-full bg-gold/35 border border-gold/60"></a>
+  </nav>
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Circular Yogamove Inline SVG Logo -->
+      <a href="#home" class="flex items-center gap-3 group shrink-0">
+        <div class="w-12 h-12 rounded-full border border-gold/45 bg-forest-light flex items-center justify-center shadow-md group-hover:border-gold transition-colors overflow-hidden">
+          <svg viewBox="0 0 200 200" class="w-12 h-12" role="img" aria-label="Yogamove Balanced Body & Mind Logo">
+            <circle cx="100" cy="100" r="98" fill="#223B2D" />
+            <!-- Smooth Golden Natarajasana (Dancer Pose) Silhouette -->
+            <g transform="translate(100, 56)" fill="#E4B26C">
+              <path d="M -8,-30 C -2,-35 9,-34 14,-27 C 21,-18 19,-5 10,0 C 4,4 -4,4 -8,-1 L -5,-6 C -2,-2 4,-2 8,-5 C 14,-9 15,-17 10,-23 C 6,-28 -1,-29 -6,-25 Z" fill-rule="evenodd" />
+              <circle cx="-11" cy="-21" r="5.5" />
+              <path d="M -15,-23 C -18,-22 -18,-18 -14,-17 Z" />
+              <path d="M -6,-15 C -2,-15 3,-11 5,-5 C 6,0 5,6 6,12 C 7,18 6,24 6,28 L 10,30 C 11,31 10,32.5 8,32.5 L -1,32.5 C -2,32.5 -2.5,31.5 -1.5,30.5 L 1.5,29 C 2,24 1.5,17 0.5,11 C -1,4 -4,-1 -9,-4 C -13,-6 -13,-12 -9,-14 Z" />
+            </g>
+            <!-- Wordmark: Yoga (white) + move (golden sand) + dot accent -->
+            <text x="98" y="128" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="37" font-weight="600" letter-spacing="0.2">
+              <tspan fill="#FFFFFF">Yoga</tspan><tspan fill="#E4B26C" font-style="italic">move</tspan>
+            </text>
+            <circle cx="171" cy="108" r="2.1" fill="#E4B26C" />
+            <!-- Flanked gold lines + tagline -->
+            <line x1="28" y1="154" x2="54" y2="154" stroke="#E4B26C" stroke-width="1.6" stroke-linecap="round" />
+            <line x1="146" y1="154" x2="172" y2="154" stroke="#E4B26C" stroke-width="1.6" stroke-linecap="round" />
+            <text x="100" y="150" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="500" fill="#E4B26C" letter-spacing="2.1">BALANCED</text>
+            <text x="100" y="164" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="500" fill="#E4B26C" letter-spacing="2.1">BODY &amp; MIND</text>
+          </svg>
+        </div>
+        <div class="leading-none hidden sm:block">
+          <div class="flex items-baseline gap-1.5">
+            <span class="text-xs font-semibold uppercase tracking-[0.26em] text-sagecream">KALPANA</span>
+            <span class="font-display text-2xl font-semibold leading-none"><span class="text-cream">Yoga</span><span class="text-gold italic">move</span></span>
+          </div>
+          <span class="block text-[9.5px] uppercase tracking-[0.22em] text-gold/80 mt-0.5">@kalpanayogamove</span>
+        </div>
+      </a>
+
+      <!-- Desktop Anchor Links -->
+      <nav class="hidden md:flex items-center gap-8 text-xs font-medium uppercase tracking-[0.18em] text-sagecream">
+        <a href="#journey" data-nav="journey" class="nav-link hover:text-gold transition-colors" data-i18n="nav_journey">Journey</a>
+        <a href="#breathe" data-nav="breathe" class="nav-link hover:text-gold transition-colors" data-i18n="nav_breathe">Breathwork</a>
+        <a href="#schedule" data-nav="schedule" class="nav-link hover:text-gold transition-colors" data-i18n="nav_schedule">Schedule</a>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <!-- Interactive EN / தமிழ் Toggle -->
+        <div class="inline-flex items-center rounded-full bg-forest-card border border-gold/30 p-0.5 text-[11px] font-semibold">
+          <button type="button" id="lang-en" class="px-3 py-1.5 rounded-full bg-gold text-forest-deep transition-all">EN</button>
+          <button type="button" id="lang-ta" class="px-3 py-1.5 rounded-full text-sagecream hover:text-gold font-tamil transition-all">தமிழ்</button>
+        </div>
+
+        <button type="button" data-open-modal="Morning Flow (6:00 – 6:45 AM)" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full btn-gold text-xs font-bold uppercase tracking-wider" data-i18n="btn_book_trial">
+          Book Free Trial
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-full text-gold border border-gold/30 hover:bg-forest-card transition">
+          <svg id="menu-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="menu-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="md:hidden hidden border-t border-gold/15 bg-forest-deep/95 backdrop-blur-lg px-6 py-5 space-y-3.5">
+      <a href="#journey" class="block text-sm font-medium text-cream hover:text-gold" data-i18n="nav_journey">Journey</a>
+      <a href="#breathe" class="block text-sm font-medium text-cream hover:text-gold" data-i18n="nav_breathe">Breathwork</a>
+      <a href="#schedule" class="block text-sm font-medium text-cream hover:text-gold" data-i18n="nav_schedule">Schedule</a>
+      <button type="button" data-open-modal="Morning Flow (6:00 – 6:45 AM)" class="w-full py-3 rounded-full btn-gold text-xs font-bold uppercase tracking-wider mt-2" data-i18n="btn_book_trial">
+        Book Free Trial
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION (PURE HTML5 CANVAS 2D LOTUS) ==================== -->
+  <section id="home" class="relative min-h-screen w-full flex items-center pt-20 overflow-hidden">
+    <!-- Pure Canvas 2D Golden Lotus Mandala & Rising Prana Particles -->
+    <canvas id="lotus-canvas" class="absolute inset-0 w-full h-full block"></canvas>
+
+    <!-- Soft left readability gradient -->
+    <div class="absolute inset-0 bg-gradient-to-r from-forest-deep/95 via-forest-deep/65 to-transparent pointer-events-none"></div>
+    <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-forest-deep to-transparent pointer-events-none"></div>
+
+    <div id="hero-parallax-content" class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 w-full py-16 lg:py-24 will-change-transform">
+      <div class="max-w-2xl">
+        <!-- Circular Yogamove Badge -->
+        <div class="inline-flex items-center gap-3 pr-4 pl-1.5 py-1.5 rounded-full glass-card text-[11px] font-medium uppercase tracking-[0.2em] text-gold mb-6">
+          <svg viewBox="0 0 200 200" class="w-9 h-9 rounded-full border border-gold/45 shrink-0" role="img" aria-label="Yogamove Badge">
+            <circle cx="100" cy="100" r="98" fill="#223B2D" />
+            <g transform="translate(100, 56)" fill="#E4B26C">
+              <path d="M -8,-30 C -2,-35 9,-34 14,-27 C 21,-18 19,-5 10,0 C 4,4 -4,4 -8,-1 L -5,-6 C -2,-2 4,-2 8,-5 C 14,-9 15,-17 10,-23 C 6,-28 -1,-29 -6,-25 Z" fill-rule="evenodd" />
+              <circle cx="-11" cy="-21" r="5.5" />
+              <path d="M -15,-23 C -18,-22 -18,-18 -14,-17 Z" />
+              <path d="M -6,-15 C -2,-15 3,-11 5,-5 C 6,0 5,6 6,12 C 7,18 6,24 6,28 L 10,30 C 11,31 10,32.5 8,32.5 L -1,32.5 C -2,32.5 -2.5,31.5 -1.5,30.5 L 1.5,29 C 2,24 1.5,17 0.5,11 C -1,4 -4,-1 -9,-4 C -13,-6 -13,-12 -9,-14 Z" />
+            </g>
+            <text x="98" y="128" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="37" font-weight="600" letter-spacing="0.2">
+              <tspan fill="#FFFFFF">Yoga</tspan><tspan fill="#E4B26C" font-style="italic">move</tspan>
+            </text>
+            <circle cx="171" cy="108" r="2.1" fill="#E4B26C" />
+            <line x1="28" y1="154" x2="54" y2="154" stroke="#E4B26C" stroke-width="1.6" stroke-linecap="round" />
+            <line x1="146" y1="154" x2="172" y2="154" stroke="#E4B26C" stroke-width="1.6" stroke-linecap="round" />
+            <text x="100" y="150" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="500" fill="#E4B26C" letter-spacing="2.1">BALANCED</text>
+            <text x="100" y="164" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="500" fill="#E4B26C" letter-spacing="2.1">BODY &amp; MIND</text>
+          </svg>
+          <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+          <span data-i18n="hero_badge">Certified Online Yoga • Google Meet</span>
+        </div>
+
+        <!-- Brand Title -->
+        <p class="text-sm sm:text-base font-semibold uppercase tracking-[0.42em] text-sagecream mb-1">KALPANA</p>
+        <h1 class="font-display text-6xl sm:text-7xl lg:text-[5.5rem] font-semibold leading-[0.98] tracking-tight mb-5">
+          <span class="text-cream">Yoga</span><span class="text-gold italic">move</span>
+        </h1>
+
+        <!-- Exact Taglines -->
+        <p class="font-display italic text-2xl sm:text-3xl lg:text-4xl text-cream leading-snug mb-3" data-i18n="hero_tagline">
+          “The Best Version of You is Still Waiting...”
+        </p>
+
+        <p class="text-sm sm:text-base text-sagecream leading-relaxed max-w-lg mb-8">
+          <span data-i18n="hero_sub">Inhale confidence. Exhale stress. Stress relief · Flexibility · Weight loss.</span>
+          <strong class="text-gold font-medium ml-1" data-i18n="hero_lang">Tamil &amp; English | Certified</strong>
+          <span class="text-gold/90 font-tamil ml-1">· தமிழிலும் கற்றுக்கொள்ளலாம்</span>
+        </p>
+
+        <!-- Hero CTAs -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-12">
+          <a href="#schedule" class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full btn-gold text-xs sm:text-sm font-bold uppercase tracking-wider">
+            <span data-i18n="hero_cta_explore">Explore Live Classes</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+          <button type="button" data-open-modal="Morning Flow (6:00 – 6:45 AM)" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full glass-card text-cream text-xs sm:text-sm font-semibold uppercase tracking-wider hover:border-gold hover:text-gold transition-all">
+            <span data-i18n="btn_book_trial">Book Free Trial</span>
+          </button>
+        </div>
+
+        <!-- Clean Stats Bar -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-xl">
+          <div class="rounded-2xl glass-card px-4 py-3.5">
+            <p class="text-xs font-bold uppercase tracking-[0.16em] text-gold">6 AM &amp; 7 PM</p>
+            <p class="text-xs text-sagecream mt-0.5" data-i18n="stat_daily">Daily Live Batches</p>
+          </div>
+          <div class="rounded-2xl glass-card px-4 py-3.5">
+            <p class="text-xs font-bold uppercase tracking-[0.16em] text-gold" data-i18n="mon_fri">Mon – Fri</p>
+            <p class="text-xs text-sagecream mt-0.5" data-i18n="stat_meet">Via Google Meet</p>
+          </div>
+          <div class="rounded-2xl glass-card px-4 py-3.5">
+            <p class="text-xs font-bold uppercase tracking-[0.16em] text-gold" data-i18n="stat_lang_title">Tamil &amp; English</p>
+            <p class="text-xs text-sagecream mt-0.5" data-i18n="stat_lang_sub">Certified Coaching</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== YOGAMOVE MANTRA MARQUEE RIBBON ==================== -->
+  <div class="marquee-wrap relative z-20 w-full overflow-hidden border-y border-gold/25 bg-forest-card/95 py-3.5">
+    <div class="marquee-track items-center gap-10 text-xs sm:text-sm font-semibold uppercase tracking-[0.26em] text-gold/90">
+      <span>Breathe</span><span class="text-cream/40">✦</span>
+      <span>Align</span><span class="text-cream/40">✦</span>
+      <span>Evolve</span><span class="text-cream/40">✦</span>
+      <span>Morning Flow 6:00 AM</span><span class="text-cream/40">✦</span>
+      <span>Evening Calm 7:00 PM</span><span class="text-cream/40">✦</span>
+      <span>Tamil &amp; English</span><span class="text-cream/40">✦</span>
+      <span class="font-tamil normal-case tracking-normal text-gold">தமிழிலும் கற்றுக்கொள்ளலாம்</span><span class="text-cream/40">✦</span>
+      <span>Breathe</span><span class="text-cream/40">✦</span>
+      <span>Align</span><span class="text-cream/40">✦</span>
+      <span>Evolve</span><span class="text-cream/40">✦</span>
+      <span>Morning Flow 6:00 AM</span><span class="text-cream/40">✦</span>
+      <span>Evening Calm 7:00 PM</span><span class="text-cream/40">✦</span>
+      <span>Tamil &amp; English</span><span class="text-cream/40">✦</span>
+      <span class="font-tamil normal-case tracking-normal text-gold">தமிழிலும் கற்றுக்கொள்ளலாம்</span><span class="text-cream/40">✦</span>
+    </div>
+  </div>
+
+  <!-- ==================== EDITORIAL YOGA JOURNEY (#journey) ==================== -->
+  <section id="journey" class="relative py-24 sm:py-28 bg-forest border-t border-gold/15 grain-bg">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div data-reveal="fade-up" class="text-center max-w-2xl mx-auto mb-12">
+            <span class="opacity-75 mr-1">03.</span><span data-i18n="j_tab_2">Evolve</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Journey Detail Card -->
+      <div id="journey-panel" data-reveal="scale-in" class="journey-panel glass-card rounded-[2rem] p-7 sm:p-10 shadow-sanctuary mb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+          <div class="lg:col-span-6">
+            <p id="jp-eyebrow" class="text-[11px] font-semibold uppercase tracking-[0.22em] text-gold mb-2">Phase 01 · Pranayama &amp; Stress Relief</p>
+            <h3 id="jp-title" class="font-display text-3xl sm:text-4xl font-semibold text-cream mb-4">Calm the Mind Before You Move</h3>
+            <p id="jp-desc" class="text-sm sm:text-base text-sagecream leading-relaxed mb-6">
+              Every session begins by slowing the breath and stepping out of daily rush. Simple guided Pranayama techniques steady the heart rate, lower stress, and build calm focus.
+            </p>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold mb-2.5" data-i18n="jp_benefits_label">Key Benefits</p>
+            <ul id="jp-benefits" class="space-y-2 text-sm text-cream/90">
+              <li class="flex items-start gap-2.5"><span class="text-gold">✦</span><span>Reduces work stress, anxiety, and mental fatigue</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-gold">✦</span><span>Improves lung capacity and steady oxygen flow</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-gold">✦</span><span>Promotes deeper, more restorative night sleep</span></li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-6 space-y-5">
+            <div>
+              <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold mb-3" data-i18n="jp_poses_label">Sanskrit &amp; English Pose Highlights</p>
+              <div id="jp-poses" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="rounded-xl bg-forest-deep/75 border border-gold/20 px-4 py-3">
+                  <p class="text-sm font-semibold text-cream">Alternate Nostril</p>
+                  <p class="text-[11px] font-display italic text-gold mt-0.5">Nadi Shodhana</p>
+                </div>
+                <div class="rounded-xl bg-forest-deep/75 border border-gold/20 px-4 py-3">
+                  <p class="text-sm font-semibold text-cream">Humming Bee Breath</p>
+                  <p class="text-[11px] font-display italic text-gold mt-0.5">Bhramari</p>
+                </div>
+                <div class="rounded-xl bg-forest-deep/75 border border-gold/20 px-4 py-3">
+                  <p class="text-sm font-semibold text-cream">Easy Seated Pose</p>
+                  <p class="text-[11px] font-display italic text-gold mt-0.5">Sukhasana</p>
+                </div>
+                <div class="rounded-xl bg-forest-deep/75 border border-gold/20 px-4 py-3">
+                  <p class="text-sm font-semibold text-cream">Child’s Pose</p>
+                  <p class="text-[11px] font-display italic text-gold mt-0.5">Balasana</p>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-2xl bg-forest-deep/85 border border-gold/20 p-5">
+              <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-gold mb-1.5" data-i18n="jp_fit_label">Inside Your 45-Minute Live Class</p>
+              <p id="jp-fit" class="text-xs sm:text-sm text-sagecream leading-relaxed">Practiced during the opening minutes of Morning Flow &amp; Evening Calm to center your mind, and revisited during final relaxation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Horizontal 45-Minute Class Flow Timeline -->
+      <div>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-8">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.22em] text-gold" data-i18n="timeline_eyebrow">Session Blueprint</span>
+            <h3 class="font-display text-3xl sm:text-4xl font-medium text-cream mt-1" data-i18n="timeline_title">45-Minute Class Flow</h3>
+          </div>
+          <p class="text-xs text-sagecream" data-i18n="timeline_sub">Live on Google Meet • Morning &amp; Evening</p>
+        </div>
+        <div id="timeline-container" class="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="hidden lg:block absolute top-11 left-8 right-8 h-px bg-gold/15 pointer-events-none"></div>
+          <div id="timeline-glow-line" class="hidden lg:block absolute top-11 left-8 h-[2px] bg-gradient-to-r from-[#E4B26C] via-[#FAF6F0] to-[#E4B26C] pointer-events-none"></div>
+
+          <div data-reveal="fade-up" class="relative rounded-2xl bg-forest-card border border-gold/20 p-6 hover:border-gold/55 transition-all">
+            <div class="timeline-node w-10 h-10 rounded-full bg-forest-deep border border-gold/40 text-gold flex items-center justify-center text-xs font-bold mb-4">01</div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold mb-1">0 – 10 min</p>
+            <h4 class="font-display text-2xl font-semibold text-cream mb-2" data-i18n="tl_1_title">Warm-up</h4>
+            <p class="text-xs text-sagecream leading-relaxed" data-i18n="tl_1_desc">Gentle joint rotations, neck and shoulder release, and mobility stretches to prepare safely.</p>
+          </div>
+
+          <div data-reveal="fade-up" class="relative rounded-2xl bg-forest-card border border-gold/20 p-6 hover:border-gold/55 transition-all">
+            <div class="timeline-node w-10 h-10 rounded-full bg-forest-deep border border-gold/40 text-gold flex items-center justify-center text-xs font-bold mb-4">02</div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold mb-1">10 – 28 min</p>
+            <h4 class="font-display text-2xl font-semibold text-cream mb-2" data-i18n="tl_2_title">Core Flow</h4>
+            <p class="text-xs text-sagecream leading-relaxed" data-i18n="tl_2_desc">Guided postures for flexibility, posture, core tone, and mindful weight loss at your own pace.</p>
+          </div>
+
+          <div data-reveal="fade-up" class="relative rounded-2xl bg-forest-card border border-gold/20 p-6 hover:border-gold/55 transition-all">
+            <div class="timeline-node w-10 h-10 rounded-full bg-forest-deep border border-gold/40 text-gold flex items-center justify-center text-xs font-bold mb-4">03</div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold mb-1">28 – 38 min</p>
+            <h4 class="font-display text-2xl font-semibold text-cream mb-2" data-i18n="tl_3_title">Breathwork</h4>
+            <p class="text-xs text-sagecream leading-relaxed" data-i18n="tl_3_desc">Calming Pranayama sequences to boost oxygen flow, steady the mind, and release stress.</p>
+          </div>
+
+          <div data-reveal="fade-up" class="relative rounded-2xl bg-forest-card border border-gold/20 p-6 hover:border-gold/55 transition-all">
+            <div class="timeline-node w-10 h-10 rounded-full bg-forest-deep border border-gold/40 text-gold flex items-center justify-center text-xs font-bold mb-4">04</div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold mb-1">38 – 45 min</p>
+            <h4 class="font-display text-2xl font-semibold text-cream mb-2" data-i18n="tl_4_title">Relaxation</h4>
+            <p class="text-xs text-sagecream leading-relaxed" data-i18n="tl_4_desc">Restorative stretches and quiet Savasana so you finish feeling light, calm, and energized.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4-7-8 GUIDED BREATHWORK SANCTUARY (#breathe) ==================== -->
+  <section id="breathe" class="py-24 sm:py-28 bg-forest-deep grain-bg border-t border-gold/15 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <!-- Concentric Blooming Lotus SVG + Radial Progress Ring -->
+        <div data-reveal="slide-left" class="lg:col-span-6">
+          <div id="breath-stage" class="relative aspect-square max-w-md mx-auto rounded-[2.5rem] glass-card shadow-sanctuary flex items-center justify-center overflow-hidden">
+            <div class="ripple-ring ripple-1"></div>
+            <div class="ripple-ring ripple-2"></div>
+            <div class="ripple-ring ripple-3"></div>
+
+            <!-- SVG Concentric Blooming Lotus & Progress Ring -->
+            <svg viewBox="0 0 260 260" class="w-[88%] h-[88%]">
+              <!-- Progress Track -->
+              <circle cx="130" cy="130" r="112" fill="none" stroke="rgba(228,178,108,0.14)" stroke-width="2.5" />
+              <circle id="breath-progress-ring" cx="130" cy="130" r="112" fill="none" stroke="#E4B26C" stroke-width="3.5" stroke-linecap="round"
+                      stroke-dasharray="703.72" stroke-dashoffset="703.72" transform="rotate(-90 130 130)" />
+
+              <!-- Outer Blooming Petals -->
+              <g id="lotus-outer" class="lotus-ring" opacity="0.45">
+                <g transform="translate(130,130)">
+                  <ellipse cx="0" cy="-54" rx="18" ry="44" fill="#E4B26C" transform="rotate(0)" />
+                  <ellipse cx="0" cy="-54" rx="18" ry="44" fill="#223B2D" stroke="#E4B26C" stroke-width="1" transform="rotate(45)" />
+                  <ellipse cx="0" cy="-54" rx="18" ry="44" fill="#E4B26C" transform="rotate(90)" />
+                  <ellipse cx="0" cy="-54" rx="18" ry="44" fill="#223B2D" stroke="#E4B26C" stroke-width="1" transform="rotate(135)" />
+                  <ellipse cx="0" cy="-54" rx="18" ry="44" fill="#E4B26C" transform="rotate(180)" />
+                  <ellipse cx="0" cy="-54" rx="18" ry="44" fill="#223B2D" stroke="#E4B26C" stroke-width="1" transform="rotate(225)" />
+                  <ellipse cx="0" cy="-54" rx="18" ry="44" fill="#E4B26C" transform="rotate(270)" />
+                  <ellipse cx="0" cy="-54" rx="18" ry="44" fill="#223B2D" stroke="#E4B26C" stroke-width="1" transform="rotate(315)" />
+                </g>
+              </g>
+
+              <!-- Inner Blooming Petals -->
+              <g id="lotus-inner" class="lotus-ring" opacity="0.72">
+                <g transform="translate(130,130) rotate(22.5)">
+                  <ellipse cx="0" cy="-34" rx="13" ry="30" fill="#E4B26C" transform="rotate(0)" />
+                  <ellipse cx="0" cy="-34" rx="13" ry="30" fill="#E4B26C" transform="rotate(60)" />
+                  <ellipse cx="0" cy="-34" rx="13" ry="30" fill="#E4B26C" transform="rotate(120)" />
+                  <ellipse cx="0" cy="-34" rx="13" ry="30" fill="#E4B26C" transform="rotate(180)" />
+                  <ellipse cx="0" cy="-34" rx="13" ry="30" fill="#E4B26C" transform="rotate(240)" />
+                  <ellipse cx="0" cy="-34" rx="13" ry="30" fill="#E4B26C" transform="rotate(300)" />
+                </g>
+              </g>
+
+              <!-- Center Sanctuary Disc -->
+              <circle cx="130" cy="130" r="46" fill="#14261C" stroke="#E4B26C" stroke-width="1.5" stroke-opacity="0.65" />
+            </svg>
+
+            <!-- Live Cue Overlay -->
+            <div class="absolute inset-0 pointer-events-none flex flex-col items-center justify-center text-center px-6">
+              <p id="breath-phase-label" class="font-display text-3xl sm:text-4xl font-semibold text-cream">Ready</p>
+              <p id="breath-countdown" class="text-[11px] font-bold text-gold mt-1 tracking-[0.22em] uppercase">4 • 7 • 8</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls & Info -->
+        <div data-reveal="slide-right" class="lg:col-span-6">
+          <span class="text-xs font-semibold uppercase tracking-[0.24em] text-gold" data-i18n="breathe_eyebrow">Guided Breathwork</span>
+          <h2 class="font-display text-4xl sm:text-5xl font-medium text-cream mt-3 mb-5 leading-tight" data-i18n="breathe_title">
+            Inhale confidence. Exhale stress.
+          </h2>
+          <p class="text-sagecream text-base sm:text-lg leading-relaxed mb-8" data-i18n="breathe_desc">
+            Pause for one calm minute. Follow the blooming lotus through the soothing 4-7-8 Pranayama rhythm to quiet your mind and restore balance.
+          </p>
+
+          <div class="grid grid-cols-3 gap-3.5 sm:gap-4 mb-8">
+            <div id="step-inhale" class="breath-step rounded-2xl bg-forest-card border border-gold/20 p-4 text-center transition-all">
+              <span class="block font-display text-3xl font-semibold text-gold">4s</span>
+              <span class="block text-[11px] uppercase tracking-wider text-sagecream mt-1" data-i18n="step_inhale">Inhale</span>
+            </div>
+            <div id="step-hold" class="breath-step rounded-2xl bg-forest-card border border-gold/20 p-4 text-center transition-all">
+              <span class="block font-display text-3xl font-semibold text-gold">7s</span>
+              <span class="block text-[11px] uppercase tracking-wider text-sagecream mt-1" data-i18n="step_hold">Hold</span>
+            </div>
+            <div id="step-exhale" class="breath-step rounded-2xl bg-forest-card border border-gold/20 p-4 text-center transition-all">
+              <span class="block font-display text-3xl font-semibold text-gold">8s</span>
+              <span class="block text-[11px] uppercase tracking-wider text-sagecream mt-1" data-i18n="step_exhale">Exhale</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <button type="button" id="breath-toggle-btn" class="inline-flex items-center gap-2.5 px-8 py-4 rounded-full btn-gold text-xs sm:text-sm font-bold uppercase tracking-wider">
+              <svg id="breath-play-icon" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
+              <svg id="breath-pause-icon" class="w-4 h-4 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" /></svg>
+              <span id="breath-btn-text" data-i18n="breathe_start">Start Breathwork</span>
+            </button>
+            <button type="button" id="breath-reset-btn" class="px-6 py-4 rounded-full border border-gold/30 text-cream text-xs sm:text-sm font-semibold uppercase tracking-wider hover:border-gold hover:text-gold transition" data-i18n="btn_reset">
+              Reset
+            </button>
+          </div>
+          <p class="mt-5 text-xs text-sagecream tracking-wide">
+            <span data-i18n="cycles_label">Completed cycles:</span> <strong id="breath-cycles" class="text-gold">0</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LIVE GOOGLE MEET SCHEDULE (#schedule) ==================== -->
+  <section id="schedule" class="py-24 sm:py-28 bg-forest border-t border-gold/15">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div data-reveal="fade-up" class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-semibold uppercase tracking-[0.24em] text-gold" data-i18n="sched_eyebrow">Live Online • Google Meet</span>
+        <h2 class="font-display text-4xl sm:text-5xl font-medium text-cream mt-3 mb-4" data-i18n="sched_title">
+          Join Our Yoga Family
+        </h2>
+        <p class="text-sagecream text-base" data-i18n="sched_sub">
+          Monday – Friday batches in Tamil &amp; English · தமிழிலும் கற்றுக்கொள்ளலாம்
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Morning Flow -->
+        <div data-reveal="slide-left" class="tilt-card rounded-3xl glass-card p-8 sm:p-10 shadow-sanctuary flex flex-col justify-between" data-tilt>
+          <div class="tilt-inner">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold/15 text-gold text-[11px] font-semibold uppercase tracking-[0.2em] mb-6 border border-gold/25">
+              <span>☀</span> <span data-i18n="mon_fri">Monday – Friday</span>
+            </div>
+            <h3 class="font-display text-4xl font-semibold text-cream mb-2" data-i18n="morning_title">Morning Flow</h3>
+            <p class="font-display text-3xl sm:text-4xl text-gold font-medium mb-5">6:00 – 6:45 AM</p>
+            <p class="text-sm text-sagecream leading-relaxed mb-7" data-i18n="morning_desc">
+              Energize your morning with dynamic flows, mobility stretches, and breath awareness designed to awaken your body and sharpen focus for the day.
+            </p>
+            <ul class="space-y-2.5 text-xs text-cream/90 mb-8">
+              <li class="flex items-center gap-2.5"><span class="text-gold">✦</span> <span data-i18n="feat_live">45-Minute Live Google Meet Session</span></li>
+              <li class="flex items-center gap-2.5"><span class="text-gold">✦</span> <span data-i18n="feat_lang">Guided in Tamil &amp; English</span></li>
+              <li class="flex items-center gap-2.5"><span class="text-gold">✦</span> <span data-i18n="feat_goal">Stress relief · Flexibility · Weight loss</span></li>
+            </ul>
+          </div>
+          <button type="button" data-open-modal="Morning Flow (6:00 – 6:45 AM)" class="tilt-inner w-full py-4 rounded-full btn-gold text-xs font-bold uppercase tracking-wider" data-i18n="btn_book_trial">
+            Book Free Trial
+          </button>
+        </div>
+
+        <!-- Evening Calm -->
+        <div data-reveal="slide-right" class="tilt-card rounded-3xl glass-card p-8 sm:p-10 shadow-sanctuary flex flex-col justify-between" data-tilt>
+          <div class="tilt-inner">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold/15 text-gold text-[11px] font-semibold uppercase tracking-[0.2em] mb-6 border border-gold/25">
+              <span>☾</span> <span data-i18n="mon_fri">Monday – Friday</span>
+            </div>
+            <h3 class="font-display text-4xl font-semibold text-cream mb-2" data-i18n="evening_title">Evening Calm</h3>
+            <p class="font-display text-3xl sm:text-4xl text-gold font-medium mb-5">7:00 – 7:45 PM</p>
+            <p class="text-sm text-sagecream leading-relaxed mb-7" data-i18n="evening_desc">
+              Unwind after work with grounding stretches, spine release, and soothing Pranayama to melt away tension and invite restful sleep.
+            </p>
+            <ul class="space-y-2.5 text-xs text-cream/90 mb-8">
+              <li class="flex items-center gap-2.5"><span class="text-gold">✦</span> <span data-i18n="feat_live">45-Minute Live Google Meet Session</span></li>
+              <li class="flex items-center gap-2.5"><span class="text-gold">✦</span> <span data-i18n="feat_lang">Guided in Tamil &amp; English</span></li>
+              <li class="flex items-center gap-2.5"><span class="text-gold">✦</span> <span data-i18n="feat_beginner">Beginner-friendly &amp; restorative</span></li>
+            </ul>
+          </div>
+          <button type="button" data-open-modal="Evening Calm (7:00 – 7:45 PM)" class="tilt-inner w-full py-4 rounded-full btn-gold text-xs font-bold uppercase tracking-wider" data-i18n="btn_book_trial">
+            Book Free Trial
+          </button>
+        </div>
+      </div>
+
+      <!-- Direct Call / Google Meet Bar -->
+      <div class="mt-10 rounded-2xl bg-gold text-forest-deep px-6 py-4 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-8 text-sm sm:text-base font-bold tracking-wide shadow-gold">
+        <span>Online : Google Meet</span>
+        <span class="hidden sm:inline opacity-40">|</span>
+        <a href="tel:+918778901029" class="hover:underline">DM or Call : 87789 01029</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="connect" class="bg-forest-deep border-t border-gold/20 pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row items-center md:items-start justify-between gap-10 pb-12 border-b border-gold/15">
+        <div class="flex flex-col items-center md:items-start text-center md:text-left">
+          <div class="flex items-center gap-4 mb-4">
+            <svg viewBox="0 0 200 200" class="w-16 h-16 shrink-0 rounded-full border border-gold/45 shadow-md" role="img" aria-label="Yogamove Balanced Body & Mind Logo">
+              <circle cx="100" cy="100" r="98" fill="#223B2D" />
+              <g transform="translate(100, 56)" fill="#E4B26C">
+                <path d="M -8,-30 C -2,-35 9,-34 14,-27 C 21,-18 19,-5 10,0 C 4,4 -4,4 -8,-1 L -5,-6 C -2,-2 4,-2 8,-5 C 14,-9 15,-17 10,-23 C 6,-28 -1,-29 -6,-25 Z" fill-rule="evenodd" />
+                <circle cx="-11" cy="-21" r="5.5" />
+                <path d="M -15,-23 C -18,-22 -18,-18 -14,-17 Z" />
+                <path d="M -6,-15 C -2,-15 3,-11 5,-5 C 6,0 5,6 6,12 C 7,18 6,24 6,28 L 10,30 C 11,31 10,32.5 8,32.5 L -1,32.5 C -2,32.5 -2.5,31.5 -1.5,30.5 L 1.5,29 C 2,24 1.5,17 0.5,11 C -1,4 -4,-1 -9,-4 C -13,-6 -13,-12 -9,-14 Z" />
+              </g>
+              <text x="98" y="128" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="37" font-weight="600" letter-spacing="0.2">
+                <tspan fill="#FFFFFF">Yoga</tspan><tspan fill="#E4B26C" font-style="italic">move</tspan>
+              </text>
+              <circle cx="171" cy="108" r="2.1" fill="#E4B26C" />
+              <line x1="28" y1="154" x2="54" y2="154" stroke="#E4B26C" stroke-width="1.6" stroke-linecap="round" />
+              <line x1="146" y1="154" x2="172" y2="154" stroke="#E4B26C" stroke-width="1.6" stroke-linecap="round" />
+              <text x="100" y="150" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="500" fill="#E4B26C" letter-spacing="2.1">BALANCED</text>
+              <text x="100" y="164" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="500" fill="#E4B26C" letter-spacing="2.1">BODY &amp; MIND</text>
+            </svg>
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.3em] text-sagecream">KALPANA</p>
+              <p class="font-display text-3xl font-semibold leading-none"><span class="text-cream">Yoga</span><span class="text-gold italic">move</span></p>
+            </div>
+          </div>
+          <p class="text-sm text-sagecream">
+            Morning Flow: 6:00–6:45 AM &nbsp;|&nbsp; Evening Calm: 7:00–7:45 PM (Mon–Fri)
+          </p>
+          <p class="text-sm text-sagecream mt-1">
+            DM or Call: <a href="tel:+918778901029" class="text-gold font-semibold hover:underline">87789 01029</a>
+          </p>
+          <p class="text-xs text-gold/85 font-tamil mt-1">தமிழிலும் கற்றுக்கொள்ளலாம்</p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-3.5">
+          <a href="https://wa.me/918778901029?text=Hi%20Kalpana!%20I%27d%20love%20to%20join%20Kalpana%20Yogamove%20online%20classes."
+             target="_blank" rel="noopener noreferrer"
+             class="px-6 py-3 rounded-full btn-gold text-xs font-bold uppercase tracking-wider">
+            WhatsApp Now
+          </a>
+          <a href="https://www.instagram.com/kalpanayogamove/" target="_blank" rel="noopener noreferrer"
+             class="px-6 py-3 rounded-full border border-gold/35 text-cream text-xs font-semibold uppercase tracking-wider hover:border-gold hover:text-gold transition">
+            @kalpanayogamove
+          </a>
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-sagecream/70 text-center sm:text-left">
+        <p>© Kalpana Yogamove · Balanced Body &amp; Mind</p>
+        <p>
+          Designed &amp; Developed by
+          <a href="https://www.mkinfinites.com" target="_blank" rel="noopener noreferrer"
+             class="text-gold hover:text-cream transition-colors font-medium">
+            MK Technologies, A unit of MK Infinites
+          </a>
+        </p>
+        <p>Live Online Yoga • Google Meet • Tamil &amp; English</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BOOK FREE TRIAL MODAL ==================== -->
+  <div id="booking-modal" class="modal-backdrop fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="modal-panel w-full max-w-md rounded-3xl bg-forest-card border border-gold/35 p-7 sm:p-8 shadow-sanctuary relative">
+      <button type="button" id="close-modal-btn" aria-label="Close modal" class="absolute top-5 right-5 p-2 rounded-full text-sagecream hover:bg-forest-light hover:text-gold transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <span class="text-[11px] font-semibold uppercase tracking-[0.22em] text-gold" data-i18n="modal_eyebrow">Join Our Yoga Family</span>
+      <h3 class="font-display text-3xl font-semibold text-cream mt-1 mb-5" data-i18n="modal_title">Book Free Trial</h3>
+
+      <div class="space-y-4">
+        <div>
+          <label for="modal-name" class="block text-xs font-medium text-sagecream mb-1.5" data-i18n="modal_name_label">Your Name</label>
+          <input id="modal-name" type="text" placeholder="Enter your name"
+                 class="w-full px-4 py-3 rounded-xl bg-forest-deep border border-gold/25 text-sm text-cream placeholder:text-sagecream/50 focus:outline-none focus:border-gold" />
+        </div>
+
+        <div>
+          <label for="modal-batch" class="block text-xs font-medium text-sagecream mb-1.5" data-i18n="modal_batch_label">Preferred Batch (Mon – Fri)</label>
+          <select id="modal-batch" class="w-full px-4 py-3 rounded-xl bg-forest-deep border border-gold/25 text-sm text-cream focus:outline-none focus:border-gold">
+            <option value="Morning Flow (6:00 – 6:45 AM)">Morning Flow (6:00 – 6:45 AM)</option>
+            <option value="Evening Calm (7:00 – 7:45 PM)">Evening Calm (7:00 – 7:45 PM)</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="modal-message" class="block text-xs font-medium text-sagecream mb-1.5" data-i18n="modal_msg_label">Pre-filled Message</label>
+          <textarea id="modal-message" rows="3" readonly
+                    class="w-full px-4 py-3 rounded-xl bg-forest-deep/80 border border-gold/15 text-xs text-sagecream leading-relaxed resize-none"></textarea>
+        </div>
+
+        <div class="space-y-2.5 pt-2">
+          <button type="button" id="whatsapp-send-btn" class="w-full py-3.5 rounded-full btn-gold text-xs font-bold uppercase tracking-wider" data-i18n="modal_wa_btn">
+            Send on WhatsApp (87789 01029)
+          </button>
+          <a href="https://www.instagram.com/kalpanayogamove/" target="_blank" rel="noopener noreferrer"
+             class="block w-full py-3 text-center rounded-full border border-gold/30 text-cream text-[11px] font-semibold uppercase tracking-wider hover:border-gold hover:text-gold transition" data-i18n="modal_ig_btn">
+            Instagram DM (@kalpanayogamove)
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ZERO-DEPENDENCY JAVASCRIPT ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      /* --------------------------------------------------------
+         1. BILINGUAL CONTENT (EN / தமிழ்)
+      -------------------------------------------------------- */
+      const i18n = {
+        en: {
+          nav_journey: 'Journey', nav_breathe: 'Breathwork', nav_schedule: 'Schedule',
+          btn_book_trial: 'Book Free Trial',
+          hero_badge: 'Certified Online Yoga • Google Meet',
+          hero_tagline: '“The Best Version of You is Still Waiting...”',
+          hero_sub: 'Inhale confidence. Exhale stress. Stress relief · Flexibility · Weight loss.',
+          hero_lang: 'Tamil & English | Certified',
+          hero_cta_explore: 'Explore Live Classes',
+          stat_daily: 'Daily Live Batches', mon_fri: 'Mon – Fri', stat_meet: 'Via Google Meet',
+          stat_lang_title: 'Tamil & English', stat_lang_sub: 'Certified Coaching',
+          journey_eyebrow: 'Breathe · Align · Evolve',
+          journey_title: 'Your Daily Yoga Journey',
+          journey_sub: 'Simple, supportive, and sustainable practices designed for stress relief, flexibility, and healthy weight loss.',
+          j_tab_0: 'Breathe', j_tab_1: 'Align', j_tab_2: 'Evolve',
+          jp_benefits_label: 'Key Benefits',
+          jp_poses_label: 'Sanskrit & English Pose Highlights',
+          jp_fit_label: 'Inside Your 45-Minute Live Class',
+          timeline_eyebrow: 'Session Blueprint', timeline_title: '45-Minute Class Flow',
+          timeline_sub: 'Live on Google Meet • Morning & Evening',
+          tl_1_title: 'Warm-up', tl_1_desc: 'Gentle joint rotations, neck and shoulder release, and mobility stretches to prepare safely.',
+          tl_2_title: 'Core Flow', tl_2_desc: 'Guided postures for flexibility, posture, core tone, and mindful weight loss at your own pace.',
+          tl_3_title: 'Breathwork', tl_3_desc: 'Calming Pranayama sequences to boost oxygen flow, steady the mind, and release stress.',
+          tl_4_title: 'Relaxation', tl_4_desc: 'Restorative stretches and quiet Savasana so you finish feeling light, calm, and energized.',
+          breathe_eyebrow: 'Guided Breathwork', breathe_title: 'Inhale confidence. Exhale stress.',
+          breathe_desc: 'Pause for one calm minute. Follow the blooming lotus through the soothing 4-7-8 Pranayama rhythm to quiet your mind and restore balance.',
+          step_inhale: 'Inhale', step_hold: 'Hold', step_exhale: 'Exhale',
+          breathe_start: 'Start Breathwork', breathe_pause: 'Pause', breathe_resume: 'Resume',
+          btn_reset: 'Reset', cycles_label: 'Completed cycles:',
+          sched_eyebrow: 'Live Online • Google Meet', sched_title: 'Join Our Yoga Family',
+          sched_sub: 'Monday – Friday batches in Tamil & English · தமிழிலும் கற்றுக்கொள்ளலாம்',
+          morning_title: 'Morning Flow', evening_title: 'Evening Calm',
+          morning_desc: 'Energize your morning with dynamic flows, mobility stretches, and breath awareness designed to awaken your body and sharpen focus for the day.',
+          evening_desc: 'Unwind after work with grounding stretches, spine release, and soothing Pranayama to melt away tension and invite restful sleep.',
+          feat_live: '45-Minute Live Google Meet Session', feat_lang: 'Guided in Tamil & English',
+          feat_goal: 'Stress relief · Flexibility · Weight loss', feat_beginner: 'Beginner-friendly & restorative',
+          modal_eyebrow: 'Join Our Yoga Family', modal_title: 'Book Free Trial',
+          modal_name_label: 'Your Name', modal_batch_label: 'Preferred Batch (Mon – Fri)',
+          modal_msg_label: 'Pre-filled Message',
+          modal_wa_btn: 'Send on WhatsApp (87789 01029)',
+          modal_ig_btn: 'Instagram DM (@kalpanayogamove)'
+        },
+        ta: {
+          nav_journey: 'பயணம்', nav_breathe: 'மூச்சுப்பயிற்சி', nav_schedule: 'நேரம்',
+          btn_book_trial: 'இலவச வகுப்பு',
+          hero_badge: 'சான்றளிக்கப்பட்ட ஆன்லைன் யோகா • Google Meet',
+          hero_tagline: '“உங்களின் சிறந்த வடிவம் இன்னும் காத்திருக்கிறது...”',
+          hero_sub: 'நம்பிக்கையை உள்ளிழுங்கள். மன அழுத்தத்தை வெளியேற்றுங்கள். மன அமைதி · நெகிழ்வுத்தன்மை · எடை குறைப்பு.',
+          hero_lang: 'தமிழ் & ஆங்கிலம் | சான்றளிக்கப்பட்டது',
+          hero_cta_explore: 'வகுப்புகளைப் பார்க்க',
+          stat_daily: 'தினசரி நேரலை வகுப்புகள்', mon_fri: 'திங்கள் – வெள்ளி', stat_meet: 'Google Meet வழியாக',
+          stat_lang_title: 'தமிழ் & ஆங்கிலம்', stat_lang_sub: 'நேரடி வழிகாட்டுதல்',
+          journey_eyebrow: 'மூச்சு · சீரமைப்பு · வளர்ச்சி',
+          journey_title: 'உங்கள் தினசரி யோகா பயணம்',
+          journey_sub: 'மன அழுத்த நிவாரணம், உடல் நெகிழ்வுத்தன்மை மற்றும் ஆரோக்கியமான எடை குறைப்பிற்கான எளிய பயிற்சிகள்.',
+          j_tab_0: 'மூச்சு', j_tab_1: 'சீரமைப்பு', j_tab_2: 'வளர்ச்சி',
+          jp_benefits_label: 'முக்கிய நன்மைகள்',
+          jp_poses_label: 'சமஸ்கிருதம் & ஆங்கில ஆசனங்கள்',
+          jp_fit_label: '45 நிமிட நேரலை வகுப்பில்',
+          timeline_eyebrow: 'வகுப்பு அமைப்பு', timeline_title: '45 நிமிட வகுப்பு ஓட்டம்',
+          timeline_sub: 'Google Meet நேரலை • காலை & மாலை',
+          tl_1_title: 'சூடேற்றம்', tl_1_desc: 'மூட்டு சுழற்சி மற்றும் கழுத்து, தோள்பட்டை இறுக்கத்தை நீக்கும் எளிய பயிற்சிகள்.',
+          tl_2_title: 'முக்கிய ஓட்டம்', tl_2_desc: 'நெகிழ்வுத்தன்மை, வலிமை மற்றும் எடை குறைப்பிற்கான வழிகாட்டப்பட்ட ஆசனங்கள்.',
+          tl_3_title: 'மூச்சுப்பயிற்சி', tl_3_desc: 'மன அமைதியையும் சுவாசத் திறனையும் மேம்படுத்தும் பிராணாயாம பயிற்சிகள்.',
+          tl_4_title: 'ஓய்வு நிலை', tl_4_desc: 'உடலும் மனமும் முழுமையான புத்துணர்ச்சி பெற அமைதியான சவாசனம்.',
+          breathe_eyebrow: 'வழிகாட்டப்பட்ட மூச்சுப்பயிற்சி', breathe_title: 'நம்பிக்கையை உள்ளிழுங்கள். மன அழுத்தத்தை வெளியேற்றுங்கள்.',
+          breathe_desc: 'ஒரு நிமிடம் அமைதியாக மூச்சைக் கவனியுங்கள். 4-7-8 பிராணாயாமத் தாளத்தைத் தொடர்ந்து மன அமைதியைப் பெறுங்கள்.',
+          step_inhale: 'உள்ளிழு', step_hold: 'நிறுத்து', step_exhale: 'வெளிவிடு',
+          breathe_start: 'தொடங்கு', breathe_pause: 'நிறுத்து', breathe_resume: 'தொடர்',
+          btn_reset: 'மீட்டமை', cycles_label: 'முடித்த சுற்றுகள்:',
+          sched_eyebrow: 'நேரலை ஆன்லைன் • Google Meet', sched_title: 'யோகா குடும்பத்தில் இணையுங்கள்',
+          sched_sub: 'திங்கள் – வெள்ளி வகுப்புகள் · தமிழிலும் கற்றுக்கொள்ளலாம்',
+          morning_title: 'காலை வகுப்பு (Morning Flow)', evening_title: 'மாலை வகுப்பு (Evening Calm)',
+          morning_desc: 'உங்கள் நாளை சுறுசுறுப்புடனும், தெளிவான மனதுடனும் தொடங்க உதவும் காலை யோகா பயிற்சி.',
+          evening_desc: 'வேலை முடிந்து உடல் மற்றும் மன அழுத்தத்தைக் குறைத்து நிம்மதியான உறக்கம் பெற மாலைப் பயிற்சி.',
+          feat_live: '45 நிமிட நேரலை Google Meet வகுப்பு', feat_lang: 'தமிழ் & ஆங்கிலத்தில் வழிகாட்டுதல்',
+          feat_goal: 'மன அமைதி · நெகிழ்வுத்தன்மை · எடை குறைப்பு', feat_beginner: 'தொடக்கநிலையாளர்களுக்கும் ஏற்றது',
+          modal_eyebrow: 'யோகா குடும்பத்தில் இணையுங்கள்', modal_title: 'இலவச வகுப்பைப் பதிவு செய்',
+          modal_name_label: 'உங்கள் பெயர்', modal_batch_label: 'வகுப்பு நேரம் (திங்கள் – வெள்ளி)',
+          modal_msg_label: 'தயாரான செய்தி',
+          modal_wa_btn: 'WhatsApp-இல் அனுப்பவும் (87789 01029)',
+          modal_ig_btn: 'Instagram DM (@kalpanayogamove)'
+        }
+      };
+
+      const journeyData = {
+        en: [
+          {
+            eyebrow: 'Phase 01 · Pranayama & Stress Relief',
+            title: 'Calm the Mind Before You Move',
+            desc: 'Every session begins by slowing the breath and stepping out of daily rush. Simple guided Pranayama techniques steady the heart rate, lower stress, and build calm focus.',
+            benefits: [
+              'Reduces work stress, anxiety, and mental fatigue',
+              'Improves lung capacity and steady oxygen flow',
+              'Promotes deeper, more restorative night sleep'
+            ],
+            poses: [
+              { name: 'Alternate Nostril', sanskrit: 'Nadi Shodhana' },
+              { name: 'Humming Bee Breath', sanskrit: 'Bhramari' },
+              { name: 'Easy Seated Pose', sanskrit: 'Sukhasana' },
+              { name: 'Child’s Pose', sanskrit: 'Balasana' }
+            ],
+            fit: 'Practiced during the opening minutes of Morning Flow & Evening Calm to center your mind, and revisited during final relaxation.'
+          },
+          {
+            eyebrow: 'Phase 02 · Flexibility & Posture',
+            title: 'Open Tight Joints With Safe Alignment',
+            desc: 'Step-by-step alignment cues unlock stiff shoulders, hips, and lower back—making every stretch feel safe, supportive, and beginner-friendly from day one.',
+            benefits: [
+              'Relieves neck, shoulder, and lower-back stiffness',
+              'Builds natural spinal mobility and tall posture',
+              'Enhances balance and everyday movement grace'
+            ],
+            poses: [
+              { name: 'Cat-Cow Flow', sanskrit: 'Marjaryasana–Bitilasana' },
+              { name: 'Downward Dog', sanskrit: 'Adho Mukha Svanasana' },
+              { name: 'Cobra Pose', sanskrit: 'Bhujangasana' },
+              { name: 'Seated Forward Fold', sanskrit: 'Paschimottanasana' }
+            ],
+            fit: 'Forms the warm-up and alignment heart of every 45-minute Google Meet session, with modifications offered in Tamil and English.'
+          },
+          {
+            eyebrow: 'Phase 03 · Strength & Weight Loss',
+            title: 'Build Sustainable Energy & Tone',
+            desc: 'Progressive weekday sequences generate healthy inner heat, tone the core, and support steady weight management without exhausting your body.',
+            benefits: [
+              'Tones core, legs, arms, and back naturally',
+              'Boosts morning metabolism and stamina',
+              'Creates a consistent Monday–Friday wellness habit'
+            ],
+            poses: [
+              { name: 'Sun Salutations', sanskrit: 'Surya Namaskar' },
+              { name: 'Warrior II', sanskrit: 'Virabhadrasana II' },
+              { name: 'Plank Pose', sanskrit: 'Phalakasana' },
+              { name: 'Chair Pose', sanskrit: 'Utkatasana' }
+            ],
+            fit: 'Integrated into the Core Flow block, especially energizing in the 6:00 AM Morning Flow batch.'
+          }
+        ],
+        ta: [
+          {
+            eyebrow: 'படி 01 · பிராணாயாமம் & மன அழுத்த நிவாரணம்',
+            title: 'இயங்கும் முன் மனதை அமைதிப்படுத்துங்கள்',
+            desc: 'ஒவ்வொரு வகுப்பும் மூச்சை மெதுவாக்கி அன்றாட அவசரத்திலிருந்து விடுபடுவதன் மூலம் தொடங்குகிறது. எளிய பிராணாயாம பயிற்சிகள் மனதை ஒருமுகப்படுத்துகின்றன.',
+            benefits: [
+              'வேலை அழுத்தம் மற்றும் மனச்சோர்வைக் குறைக்கும்',
+              'நுரையீரல் திறனையும் சீரான சுவாசத்தையும் மேம்படுத்தும்',
+              'ஆழமான மற்றும் நிம்மதியான உறக்கத்திற்கு உதவும்'
+            ],
+            poses: [
+              { name: 'நாடி சுத்தி', sanskrit: 'Nadi Shodhana' },
+              { name: 'பிராமரி மூச்சு', sanskrit: 'Bhramari' },
+              { name: 'சுகாசனம்', sanskrit: 'Sukhasana' },
+              { name: 'பாலாசனம்', sanskrit: 'Balasana' }
+            ],
+            fit: 'காலை மற்றும் மாலை வகுப்புகளின் தொடக்கத்திலும் இறுதித் தளர்விலும் மனதை ஒருமுகப்படுத்தப் பயிற்சி செய்யப்படுகிறது.'
+          },
+          {
+            eyebrow: 'படி 02 · நெகிழ்வுத்தன்மை & சீரான தோரணை',
+            title: 'பாதுகாப்பான சீரமைப்புடன் மூட்டுகளைத் தளர்த்துங்கள்',
+            desc: 'படிப்படியான வழிகாட்டுதல்கள் மூலம் தோள்பட்டை, இடுப்பு மற்றும் முதுகு இறுக்கத்தை நீக்கி, தொடக்கநிலையாளர்களுக்கும் எளிதாகப் பயிற்சி செய்ய உதவுகிறது.',
+            benefits: [
+              'கழுத்து, தோள்பட்டை மற்றும் முதுகு வலியைக் குறைக்கும்',
+              'முதுகுத்தண்டின் நெகிழ்வுத்தன்மையை மேம்படுத்தும்',
+              'உடல் சமநிலையையும் நேர்த்தியான தோரணையையும் வளர்க்கும்'
+            ],
+            poses: [
+              { name: 'பூனை-பசு நிலை', sanskrit: 'Marjaryasana–Bitilasana' },
+              { name: 'கீழ்நோக்கிய நாய் நிலை', sanskrit: 'Adho Mukha Svanasana' },
+              { name: 'புஜங்காசனம்', sanskrit: 'Bhujangasana' },
+              { name: 'பச்சிமோத்தாசனம்', sanskrit: 'Paschimottanasana' }
+            ],
+            fit: 'ஒவ்வொரு 45 நிமிட Google Meet வகுப்பிலும் தமிழ் மற்றும் ஆங்கில விளக்கங்களுடன் பாதுகாப்பாகக் கற்றுக்கொடுக்கப்படுகிறது.'
+          },
+          {
+            eyebrow: 'படி 03 · வலிமை & ஆரோக்கியமான எடை குறைப்பு',
+            title: 'நீடித்த ஆற்றலையும் உடல் உறுதியையும் பெறுங்கள்',
+            desc: 'தொடர்ச்சியான திங்கள்–வெள்ளி பயிற்சிகள் உடலில் ஆரோக்கியமான வெப்பத்தை உருவாக்கி, தசைகளை வலுப்படுத்தி, எடை மேலாண்மைக்கு உதவுகின்றன.',
+            benefits: [
+              'வயிறு, கால்கள் மற்றும் கைகளை இயற்கையாக வலுப்படுத்தும்',
+              'காலை சுறுசுறுப்பையும் சகிப்புத்தன்மையையும் அதிகரிக்கும்',
+              'திங்கள் முதல் வெள்ளி வரை தொடர்ச்சியான நற்பழக்கத்தை உருவாக்கும்'
+            ],
+            poses: [
+              { name: 'சூரிய நமஸ்காரம்', sanskrit: 'Surya Namaskar' },
+              { name: 'வீரபத்ராசனம் II', sanskrit: 'Virabhadrasana II' },
+              { name: 'பலகை நிலை', sanskrit: 'Phalakasana' },
+              { name: 'உட்கடாசனம்', sanskrit: 'Utkatasana' }
+            ],
+            fit: 'வகுப்பின் முக்கிய ஓட்டப் பகுதியில், குறிப்பாக காலை 6:00 மணி Morning Flow வகுப்பில் சிறப்பாக இணைக்கப்படுகிறது.'
+          }
+        ]
+      };
+
+      let currentLang = 'en';
+      let currentJourney = 0;
+
+      const tabs = document.querySelectorAll('.journey-tab');
+      const indicator = document.getElementById('journey-indicator');
+      const panel = document.getElementById('journey-panel');
+
+      function updateIndicator(index) {
+        const activeTab = tabs[index];
+        if (!activeTab || !indicator) return;
+        indicator.style.width = `${activeTab.offsetWidth}px`;
+        indicator.style.transform = `translateX(${activeTab.offsetLeft - 6}px)`;
+      }
+
+      function renderJourney(index, animate = true) {
+        currentJourney = index;
+        tabs.forEach((t, i) => {
+          t.classList.toggle('active', i === index);
+          t.classList.toggle('text-sagecream', i !== index);
+        });
+        updateIndicator(index);
+
+        const data = journeyData[currentLang][index];
+        const applyContent = () => {
+          document.getElementById('jp-eyebrow').textContent = data.eyebrow;
+          document.getElementById('jp-title').textContent = data.title;
+          document.getElementById('jp-desc').textContent = data.desc;
+          document.getElementById('jp-fit').textContent = data.fit;
+          document.getElementById('jp-benefits').innerHTML = data.benefits
+            .map(b => `<li class="flex items-start gap-2.5"><span class="text-gold">✦</span><span>${b}</span></li>`)
+            .join('');
+          document.getElementById('jp-poses').innerHTML = data.poses
+            .map(p => `<div class="rounded-xl bg-forest-deep/75 border border-gold/20 px-4 py-3"><p class="text-sm font-semibold text-cream">${p.name}</p><p class="text-[11px] font-display italic text-gold mt-0.5">${p.sanskrit}</p></div>`)
+            .join('');
+        };
+
+        if (animate && panel) {
+          panel.classList.add('switching');
+          setTimeout(() => {
+            applyContent();
+            panel.classList.remove('switching');
+          }, 160);
+        } else {
+          applyContent();
+        }
+      }
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => renderJourney(Number(tab.dataset.journey), true));
+      });
+      window.addEventListener('resize', () => updateIndicator(currentJourney));
+      renderJourney(0, false);
+
+      // Language Toggle
+      const langEnBtn = document.getElementById('lang-en');
+      const langTaBtn = document.getElementById('lang-ta');
+
+      function applyLanguage(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        if (lang === 'en') {
+          langEnBtn.className = 'px-3 py-1.5 rounded-full bg-gold text-forest-deep transition-all';
+          langTaBtn.className = 'px-3 py-1.5 rounded-full text-sagecream hover:text-gold font-tamil transition-all';
+        } else {
+          langTaBtn.className = 'px-3 py-1.5 rounded-full bg-gold text-forest-deep font-tamil transition-all';
+          langEnBtn.className = 'px-3 py-1.5 rounded-full text-sagecream hover:text-gold transition-all';
+        }
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.dataset.i18n;
+          if (i18n[lang][key]) el.textContent = i18n[lang][key];
+        });
+        renderJourney(currentJourney, false);
+        updateBreathBtnText();
+        updateModalMessage();
+      }
+
+      langEnBtn.addEventListener('click', () => applyLanguage('en'));
+      langTaBtn.addEventListener('click', () => applyLanguage('ta'));
+
+      /* --------------------------------------------------------
+         2. MOBILE MENU
+      -------------------------------------------------------- */
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuOpen = document.getElementById('menu-open');
+      const menuClose = document.getElementById('menu-close');
+
+      mobileBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuOpen.classList.toggle('hidden', isHidden);
+        menuClose.classList.toggle('hidden', !isHidden);
+      });
+      mobileMenu.querySelectorAll('a, button').forEach(el => {
+        el.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          menuOpen.classList.remove('hidden');
+          menuClose.classList.add('hidden');
+        });
+      });
+
+      /* --------------------------------------------------------
+         3. SUBTLE CSS 3D TILT CARDS
+      -------------------------------------------------------- */
+      document.querySelectorAll('[data-tilt]').forEach(card => {
+        card.addEventListener('mousemove', e => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          card.style.setProperty('--mx', `${(x / rect.width) * 100}%`);
+          card.style.setProperty('--my', `${(y / rect.height) * 100}%`);
+          const rotX = ((y - rect.height / 2) / (rect.height / 2)) * -5;
+          const rotY = ((x - rect.width / 2) / (rect.width / 2)) * 5;
+          card.style.transform = `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) scale(1.01)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg) scale(1)';
+        });
+      });
+
+      /* --------------------------------------------------------
+         4. BOOK FREE TRIAL MODAL (WHATSAPP + INSTAGRAM)
+      -------------------------------------------------------- */
+      const modal = document.getElementById('booking-modal');
+      const modalName = document.getElementById('modal-name');
+      const modalBatch = document.getElementById('modal-batch');
+      const modalMsg = document.getElementById('modal-message');
+
+      function updateModalMessage() {
+        const name = modalName.value.trim() || 'a new student';
+        const batch = modalBatch.value;
+        modalMsg.value = currentLang === 'ta'
+          ? `வணக்கம் கல்பனா! என் பெயர் ${name}. Kalpana Yogamove "${batch}" (திங்கள்–வெள்ளி, Google Meet) இலவச அறிமுக வகுப்பில் இணைய விரும்புகிறேன்.`
+          : `Hi Kalpana! I'm ${name}. I'd love to book a free trial for "${batch}" (Mon–Fri, Google Meet) at Kalpana Yogamove.`;
+      }
+
+      document.querySelectorAll('[data-open-modal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          modalBatch.value = btn.dataset.openModal;
+          updateModalMessage();
+          modal.classList.add('open');
+        });
+      });
+
+      document.getElementById('close-modal-btn').addEventListener('click', () => modal.classList.remove('open'));
+      modal.addEventListener('click', e => {
+        if (e.target === modal) modal.classList.remove('open');
+      });
+      modalName.addEventListener('input', updateModalMessage);
+      modalBatch.addEventListener('change', updateModalMessage);
+
+      document.getElementById('whatsapp-send-btn').addEventListener('click', () => {
+        const url = `https://wa.me/918778901029?text=${encodeURIComponent(modalMsg.value)}`;
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+
+      /* --------------------------------------------------------
+         5. INTERACTIVE 4-7-8 BREATHWORK SANCTUARY
+      -------------------------------------------------------- */
+      const phases = [
+        { nameEn: 'Inhale', nameTa: 'உள்ளிழு', duration: 4, stepId: 'step-inhale' },
+        { nameEn: 'Hold', nameTa: 'நிறுத்து', duration: 7, stepId: 'step-hold' },
+        { nameEn: 'Exhale', nameTa: 'வெளிவிடு', duration: 8, stepId: 'step-exhale' }
+      ];
+      const RING_CIRC = 703.72;
+      const progressRing = document.getElementById('breath-progress-ring');
+      const outerLotus = document.getElementById('lotus-outer');
+      const innerLotus = document.getElementById('lotus-inner');
+      const breathLabel = document.getElementById('breath-phase-label');
+      const breathCount = document.getElementById('breath-countdown');
+      const breathCyclesEl = document.getElementById('breath-cycles');
+      const breathStage = document.getElementById('breath-stage');
+      const breathBtnText = document.getElementById('breath-btn-text');
+      const playIcon = document.getElementById('breath-play-icon');
+      const pauseIcon = document.getElementById('breath-pause-icon');
+
+      let bRunning = false;
+      let bStarted = false;
+      let bPhase = 0;
+      let bElapsed = 0;
+      let bCycles = 0;
+      let bLast = performance.now();
+
+      function updateBreathBtnText() {
+        const dict = i18n[currentLang];
+        if (!bStarted) breathBtnText.textContent = dict.breathe_start;
+        else breathBtnText.textContent = bRunning ? dict.breathe_pause : dict.breathe_resume;
+      }
+
+      function highlightStep(id) {
+        document.querySelectorAll('.breath-step').forEach(el => {
+          el.classList.remove('border-gold', 'bg-forest-light');
+          el.classList.add('border-gold/20', 'bg-forest-card');
+        });
+        if (id) {
+          const target = document.getElementById(id);
+          target.classList.remove('border-gold/20', 'bg-forest-card');
+          target.classList.add('border-gold', 'bg-forest-light');
+        }
+      }
+
+      document.getElementById('breath-toggle-btn').addEventListener('click', () => {
+        bStarted = true;
+        bRunning = !bRunning;
+        bLast = performance.now();
+        playIcon.classList.toggle('hidden', bRunning);
+        pauseIcon.classList.toggle('hidden', !bRunning);
+        breathStage.classList.toggle('ripple-active', bRunning);
+        updateBreathBtnText();
+      });
+
+      document.getElementById('breath-reset-btn').addEventListener('click', () => {
+        bRunning = false;
+        bStarted = false;
+        bPhase = 0;
+        bElapsed = 0;
+        bCycles = 0;
+        breathCyclesEl.textContent = '0';
+        breathLabel.textContent = 'Ready';
+        breathCount.textContent = '4 • 7 • 8';
+        progressRing.style.strokeDashoffset = RING_CIRC;
+        outerLotus.style.transform = 'scale(1)';
+        innerLotus.style.transform = 'scale(1)';
+        playIcon.classList.remove('hidden');
+        pauseIcon.classList.add('hidden');
+        breathStage.classList.remove('ripple-active');
+        highlightStep(null);
+        updateBreathBtnText();
+      });
+
+      function tickBreath(now) {
+        requestAnimationFrame(tickBreath);
+        const dt = Math.min((now - bLast) / 1000, 0.1);
+        bLast = now;
+
+        if (!bRunning) {
+          const idleScale = 1 + Math.sin(now * 0.0014) * 0.04;
+          outerLotus.style.transform = `scale(${idleScale})`;
+          innerLotus.style.transform = `scale(${1 + Math.sin(now * 0.0014 + 0.5) * 0.05})`;
+          return;
+        }
+
+        const p = phases[bPhase];
+        bElapsed += dt;
+        const progress = Math.min(bElapsed / p.duration, 1);
+        const remaining = Math.max(0, Math.ceil(p.duration - bElapsed));
+
+        breathLabel.textContent = currentLang === 'ta' ? p.nameTa : p.nameEn;
+        breathCount.textContent = `${remaining}s`;
+        highlightStep(p.stepId);
+        progressRing.style.strokeDashoffset = RING_CIRC * (1 - progress);
+
+        let scale = 1;
+        if (bPhase === 0) scale = 0.78 + progress * 0.34;
+        else if (bPhase === 1) scale = 1.12 + Math.sin(now * 0.004) * 0.02;
+        else scale = 1.12 - progress * 0.34;
+
+        outerLotus.style.transform = `scale(${scale})`;
+        innerLotus.style.transform = `scale(${0.92 * scale})`;
+
+        if (bElapsed >= p.duration) {
+          bElapsed = 0;
+          bPhase = (bPhase + 1) % phases.length;
+          if (bPhase === 0) {
+            bCycles += 1;
+            breathCyclesEl.textContent = String(bCycles);
+          }
+        }
+      }
+      requestAnimationFrame(tickBreath);
+
+      /* --------------------------------------------------------
+         6. PURE HTML5 CANVAS 2D: GOLDEN LOTUS MANDALA & PRANA
+            (Zero external 3D dependencies — instant 60fps load)
+      -------------------------------------------------------- */
+      const canvas = document.getElementById('lotus-canvas');
+      if (canvas && canvas.getContext) {
+        const ctx = canvas.getContext('2d');
+        let width = 0;
+        let height = 0;
+        let dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+        const particles = Array.from({ length: 75 }, () => ({
+          x: Math.random(),
+          y: Math.random(),
+          r: 1 + Math.random() * 2.4,
+          speed: 0.015 + Math.random() * 0.035,
+          alpha: 0.25 + Math.random() * 0.55,
+          drift: (Math.random() - 0.5) * 0.02
+        }));
+
+        let targetPx = 0;
+        let targetPy = 0;
+        let curPx = 0;
+        let curPy = 0;
+
+        function resizeCanvas() {
+          width = canvas.parentElement.clientWidth;
+          height = canvas.parentElement.clientHeight;
+          dpr = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = Math.max(1, Math.floor(width * dpr));
+          canvas.height = Math.max(1, Math.floor(height * dpr));
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        window.addEventListener('mousemove', e => {
+          targetPx = (e.clientX / window.innerWidth - 0.5) * 32;
+          targetPy = (e.clientY / window.innerHeight - 0.5) * 24;
+        });
+        window.addEventListener('touchmove', e => {
+          if (e.touches.length > 0) {
+            targetPx = (e.touches[0].clientX / window.innerWidth - 0.5) * 28;
+            targetPy = (e.touches[0].clientY / window.innerHeight - 0.5) * 20;
+          }
+        }, { passive: true });
+
+        function drawPetal(len, wid, fill, stroke, alpha) {
+          ctx.save();
+          ctx.globalAlpha = alpha;
+          ctx.beginPath();
+          ctx.moveTo(0, 0);
+          ctx.bezierCurveTo(wid, -len * 0.35, wid * 0.85, -len * 0.82, 0, -len);
+          ctx.bezierCurveTo(-wid * 0.85, -len * 0.82, -wid, -len * 0.35, 0, 0);
+          ctx.closePath();
+          if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+          if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = 1.1; ctx.stroke(); }
+          ctx.restore();
+        }
+
+        let startTime = performance.now();
+        function renderLotus(now) {
+          requestAnimationFrame(renderLotus);
+          const t = (now - startTime) * 0.001;
+
+          curPx += (targetPx - curPx) * 0.05;
+          curPy += (targetPy - curPy) * 0.05;
+
+          ctx.clearRect(0, 0, width, height);
+
+          // Position mandala to the right on desktop, centered softly on mobile
+          const isDesktop = width >= 1024;
+          const scrollProgressHero = Math.min(window.scrollY / Math.max(height, 1), 1.2);
+          const scrollBloom = 1 + scrollProgressHero * 0.22;
+          const scrollSpin = scrollProgressHero * 0.55;
+          const cx = (isDesktop ? width * 0.72 : width * 0.55) + curPx;
+          const cy = height * 0.5 + curPy - scrollProgressHero * 42;
+          const baseR = Math.min(width, height) * (isDesktop ? 0.36 : 0.42) * scrollBloom;
+          const breathe = 1 + Math.sin(t * 0.75) * 0.045;
+
+          // Warm golden ambient aura
+          const glow = ctx.createRadialGradient(cx, cy, baseR * 0.08, cx, cy, baseR * 1.35);
+          glow.addColorStop(0, 'rgba(228, 178, 108, 0.24)');
+          glow.addColorStop(0.45, 'rgba(34, 59, 45, 0.28)');
+          glow.addColorStop(1, 'rgba(20, 38, 28, 0)');
+          ctx.fillStyle = glow;
+          ctx.beginPath();
+          ctx.arc(cx, cy, baseR * 1.35, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Sacred Geometry Orbital Rings (3D tilted ellipses)
+          ctx.save();
+          ctx.translate(cx, cy);
+          ctx.strokeStyle = 'rgba(228, 178, 108, 0.28)';
+          ctx.lineWidth = 1.2;
+          ctx.save();
+          ctx.rotate(t * 0.08);
+          ctx.beginPath();
+          ctx.ellipse(0, 0, baseR * 1.05, baseR * 0.44, 0, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.restore();
+
+          ctx.strokeStyle = 'rgba(250, 246, 240, 0.16)';
+          ctx.save();
+          ctx.rotate(-t * 0.06 + Math.PI / 3);
+          ctx.beginPath();
+          ctx.ellipse(0, 0, baseR * 1.18, baseR * 0.52, 0, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.restore();
+
+          // Outer 12-Petal Golden & Emerald Lotus Ring
+          ctx.save();
+          ctx.rotate(t * 0.06 + scrollSpin);
+          ctx.scale(breathe, breathe);
+          for (let i = 0; i < 12; i++) {
+            ctx.save();
+            ctx.rotate((i / 12) * Math.PI * 2);
+            const isGold = i % 2 === 0;
+            drawPetal(
+              baseR * 0.86,
+              baseR * 0.26,
+              isGold ? 'rgba(228, 178, 108, 0.22)' : 'rgba(34, 59, 45, 0.65)',
+              'rgba(228, 178, 108, 0.55)',
+              0.9
+            );
+            ctx.restore();
+          }
+          ctx.restore();
+
+          // Inner 8-Petal Luminous Lotus Ring
+          ctx.save();
+          ctx.rotate(-t * 0.1 - scrollSpin * 0.8);
+          ctx.scale(1 + Math.sin(t * 0.75 + 0.6) * 0.055, 1 + Math.sin(t * 0.75 + 0.6) * 0.055);
+          for (let i = 0; i < 8; i++) {
+            ctx.save();
+            ctx.rotate((i / 8) * Math.PI * 2 + 0.2);
+            drawPetal(
+              baseR * 0.56,
+              baseR * 0.2,
+              'rgba(228, 178, 108, 0.34)',
+              'rgba(250, 246, 240, 0.45)',
+              0.95
+            );
+            ctx.restore();
+          }
+          ctx.restore();
+
+          // Glowing Center Core
+          const coreGrad = ctx.createRadialGradient(0, 0, 2, 0, 0, baseR * 0.24 * breathe);
+          coreGrad.addColorStop(0, '#FAF6F0');
+          coreGrad.addColorStop(0.45, '#E4B26C');
+          coreGrad.addColorStop(1, 'rgba(228, 178, 108, 0)');
+          ctx.fillStyle = coreGrad;
+          ctx.beginPath();
+          ctx.arc(0, 0, baseR * 0.24 * breathe, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+
+          // Rising Golden Prana Particles
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.y -= p.speed * 0.016;
+            p.x += Math.sin(t + i) * p.drift * 0.02;
+            if (p.y < -0.02) {
+              p.y = 1.02;
+              p.x = Math.random();
+            }
+            ctx.fillStyle = `rgba(228, 178, 108, ${p.alpha})`;
+            ctx.beginPath();
+            ctx.arc(p.x * width, p.y * height, p.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+        requestAnimationFrame(renderLotus);
+      }
+
+      /* --------------------------------------------------------
+         7. SCROLL-DRIVEN CHOREOGRAPHY, PROGRESS RAIL & ORBS
+            (With 300ms safety fallback so nothing stays hidden)
+      -------------------------------------------------------- */
+      const progressBar = document.getElementById('scroll-progress-bar');
+      const heroContent = document.getElementById('hero-parallax-content');
+      const orbGold = document.getElementById('orb-gold');
+      const orbForest = document.getElementById('orb-forest');
+      const timelineContainer = document.getElementById('timeline-container');
+      const timelineGlowLine = document.getElementById('timeline-glow-line');
+      const timelineNodes = document.querySelectorAll('.timeline-node');
+      const sectionDots = document.querySelectorAll('.section-dot');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const trackedSections = ['home', 'journey', 'breathe', 'schedule', 'connect'];
+
+      function onScrollUpdate() {
+        const scrollY = window.scrollY || window.pageYOffset;
+        const maxScroll = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+        const progress = Math.min(Math.max((scrollY / maxScroll) * 100, 0), 100);
+
+        if (progressBar) progressBar.style.width = `${progress}%`;
+
+        // Hero text soft parallax drift & fade
+        if (heroContent) {
+          const heroH = window.innerHeight || 800;
+          const hp = Math.min(scrollY / heroH, 1);
+          heroContent.style.transform = `translate3d(0, ${hp * -36}px, 0)`;
+          heroContent.style.opacity = `${Math.max(1 - hp * 0.85, 0.15)}`;
+        }
+
+        // Ambient aura orbs drifting in opposite directions
+        if (orbGold) orbGold.style.transform = `translate3d(${scrollY * 0.04}px, ${scrollY * -0.06}px, 0)`;
+        if (orbForest) orbForest.style.transform = `translate3d(${scrollY * -0.04}px, ${scrollY * 0.05}px, 0)`;
+
+        // 45-Minute Class Flow animated golden line
+        if (timelineContainer && timelineGlowLine) {
+          const rect = timelineContainer.getBoundingClientRect();
+          const vh = window.innerHeight || 800;
+          const start = vh * 0.88;
+          const end = vh * 0.3;
+          const raw = (start - rect.top) / (start - end);
+          const linePct = Math.min(Math.max(raw * 100, 0), 100);
+          timelineGlowLine.style.width = `calc(${linePct}% - 4rem)`;
+          timelineNodes.forEach((node, idx) => {
+            node.classList.toggle('lit', linePct >= idx * 25 + 6);
+          });
+        }
+
+        // Active section dot & navbar link underline
+        let currentSection = 'home';
+        const marker = scrollY + window.innerHeight * 0.35;
+        trackedSections.forEach(id => {
+          const el = document.getElementById(id);
+          if (el && el.offsetTop <= marker) currentSection = id;
+        });
+        sectionDots.forEach(dot => dot.classList.toggle('active', dot.dataset.section === currentSection));
+        navLinks.forEach(link => link.classList.toggle('active', link.dataset.nav === currentSection));
+      }
+
+      window.addEventListener('scroll', onScrollUpdate, { passive: true });
+      window.addEventListener('resize', onScrollUpdate);
+      onScrollUpdate();
+
+      // Safe Scroll-Reveal Observer
+      const revealEls = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window) {
+        revealEls.forEach(el => el.classList.add('reveal-init'));
+        const revealObserver = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('reveal-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach(el => revealObserver.observe(el));
+
+        // 300ms safety fallback so every element is guaranteed visible
+        setTimeout(() => {
+          revealEls.forEach(el => el.classList.add('reveal-visible'));
+        }, 300);
+      } else {
+        revealEls.forEach(el => el.classList.add('reveal-visible'));
+      }
+
+      /* --------------------------------------------------------
+         8. YOGA-INSPIRED INTERACTIVE CURSOR LAYER
+            (Desktop fine pointers only; gracefully skipped on touch)
+      -------------------------------------------------------- */
+      const yogaCursorCanvas = document.getElementById('yogaCursorCanvas');
+      const isFinePointer = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
+
+      if (yogaCursorCanvas && isFinePointer && yogaCursorCanvas.getContext) {
+        const yCtx = yogaCursorCanvas.getContext('2d');
+        let cWidth = window.innerWidth;
+        let cHeight = window.innerHeight;
+        let cDpr = Math.min(window.devicePixelRatio || 1, 2);
+
+        function resizeCursorCanvas() {
+          cWidth = window.innerWidth;
+          cHeight = window.innerHeight;
+          cDpr = Math.min(window.devicePixelRatio || 1, 2);
+          yogaCursorCanvas.width = Math.max(1, Math.floor(cWidth * cDpr));
+          yogaCursorCanvas.height = Math.max(1, Math.floor(cHeight * cDpr));
+          yCtx.setTransform(cDpr, 0, 0, cDpr, 0, 0);
+        }
+        resizeCursorCanvas();
+        window.addEventListener('resize', resizeCursorCanvas);
+
+        let mouseX = cWidth * 0.5;
+        let mouseY = cHeight * 0.5;
+        let followerX = mouseX;
+        let followerY = mouseY;
+        let cursorVisible = false;
+        let isHoveringInteractive = false;
+        let hoverScale = 1;
+        let lastSpawnX = mouseX;
+        let lastSpawnY = mouseY;
+
+        const pranaTrail = [];
+        const singingRipples = [];
+
+        const interactiveSelector = 'a, button, .btn, .schedule-card, .tab-btn, .logo-badge, .tilt-card, .journey-tab, input, select, textarea';
+
+        function spawnPranaParticle(x, y) {
+          const isCream = Math.random() > 0.58;
+          const isPetalSpark = Math.random() > 0.72;
+          pranaTrail.push({
+            x: x + (Math.random() - 0.5) * 8,
+            y: y + (Math.random() - 0.5) * 8,
+            vx: (Math.random() - 0.5) * 0.55,
+            vy: -(0.35 + Math.random() * 0.75), // Gently floats upward
+            size: isPetalSpark ? (2.6 + Math.random() * 2.2) : (1.1 + Math.random() * 1.9),
+            life: 1,
+            decay: 0.014 + Math.random() * 0.014,
+            color: isCream ? '250, 246, 240' : '228, 178, 108',
+            isPetal: isPetalSpark,
+            angle: Math.random() * Math.PI * 2,
+            spin: (Math.random() - 0.5) * 0.06
+          });
+          if (pranaTrail.length > 90) {
+            pranaTrail.shift();
+          }
+        }
+
+        function spawnSingingBowlRipples(x, y) {
+          // Two concentric expanding golden ripples like a Tibetan singing bowl
+          singingRipples.push({ x, y, radius: 8, maxRadius: 56, alpha: 0.75, speed: 1.45, lineWidth: 1.6 });
+          singingRipples.push({ x, y, radius: 2, maxRadius: 84, alpha: 0.45, speed: 1.15, lineWidth: 1.0 });
+        }
+
+        document.addEventListener('mousemove', (e) => {
+          mouseX = e.clientX;
+          mouseY = e.clientY;
+          cursorVisible = true;
+
+          const dx = mouseX - lastSpawnX;
+          const dy = mouseY - lastSpawnY;
+          const dist = Math.hypot(dx, dy);
+          if (dist > 6) {
+            spawnPranaParticle(mouseX, mouseY);
+            if (dist > 22) {
+              spawnPranaParticle(mouseX - dx * 0.45, mouseY - dy * 0.45);
+            }
+            lastSpawnX = mouseX;
+            lastSpawnY = mouseY;
+          }
+
+          const hovered = e.target && e.target.closest ? e.target.closest(interactiveSelector) : null;
+          isHoveringInteractive = Boolean(hovered);
+        }, { passive: true });
+
+        document.addEventListener('mousedown', (e) => {
+          cursorVisible = true;
+          spawnSingingBowlRipples(e.clientX, e.clientY);
+          for (let i = 0; i < 6; i++) {
+            spawnPranaParticle(e.clientX, e.clientY);
+          }
+        });
+
+        document.addEventListener('mouseleave', () => {
+          cursorVisible = false;
+        });
+
+        function drawMiniLotusFollower(x, y, time, scale) {
+          yCtx.save();
+          yCtx.translate(x, y);
+
+          // Soft ambient golden halo glow
+          const haloR = 26 * scale;
+          const haloGrad = yCtx.createRadialGradient(0, 0, 2, 0, 0, haloR);
+          haloGrad.addColorStop(0, isHoveringInteractive ? 'rgba(228, 178, 108, 0.28)' : 'rgba(228, 178, 108, 0.14)');
+          haloGrad.addColorStop(1, 'rgba(228, 178, 108, 0)');
+          yCtx.fillStyle = haloGrad;
+          yCtx.beginPath();
+          yCtx.arc(0, 0, haloR, 0, Math.PI * 2);
+          yCtx.fill();
+
+          // Outer sacred geometry subtle ring
+          yCtx.strokeStyle = isHoveringInteractive ? 'rgba(228, 178, 108, 0.72)' : 'rgba(228, 178, 108, 0.35)';
+          yCtx.lineWidth = isHoveringInteractive ? 1.3 : 0.9;
+          yCtx.beginPath();
+          yCtx.arc(0, 0, 17 * scale, 0, Math.PI * 2);
+          yCtx.stroke();
+
+          // Rotating 8-petal miniature golden lotus ring
+          yCtx.save();
+          yCtx.rotate(time * (isHoveringInteractive ? 0.95 : 0.42));
+          const petalLen = 13.5 * scale;
+          const petalWid = 4.2 * scale;
+          for (let i = 0; i < 8; i++) {
+            yCtx.save();
+            yCtx.rotate((i / 8) * Math.PI * 2);
+            yCtx.beginPath();
+            yCtx.moveTo(0, -3.5 * scale);
+            yCtx.quadraticCurveTo(petalWid, -petalLen * 0.55, 0, -petalLen);
+            yCtx.quadraticCurveTo(-petalWid, -petalLen * 0.55, 0, -3.5 * scale);
+            yCtx.closePath();
+            yCtx.fillStyle = i % 2 === 0
+              ? (isHoveringInteractive ? 'rgba(228, 178, 108, 0.28)' : 'rgba(228, 178, 108, 0.14)')
+              : 'rgba(250, 246, 240, 0.08)';
+            yCtx.fill();
+            yCtx.strokeStyle = isHoveringInteractive ? 'rgba(228, 178, 108, 0.85)' : 'rgba(228, 178, 108, 0.55)';
+            yCtx.lineWidth = 0.85;
+            yCtx.stroke();
+            yCtx.restore();
+          }
+          yCtx.restore();
+
+          // Soft inner breathing dot
+          const dotPulse = 2.6 + Math.sin(time * 3.2) * 0.6;
+          yCtx.fillStyle = '#FAF6F0';
+          yCtx.beginPath();
+          yCtx.arc(0, 0, dotPulse * (isHoveringInteractive ? 1.15 : 1), 0, Math.PI * 2);
+          yCtx.fill();
+
+          yCtx.restore();
+        }
+
+        function animateYogaCursor(now) {
+          requestAnimationFrame(animateYogaCursor);
+          const t = now * 0.001;
+          yCtx.clearRect(0, 0, cWidth, cHeight);
+
+          // Gentle lerp easing (0.14) toward real pointer
+          followerX += (mouseX - followerX) * 0.14;
+          followerY += (mouseY - followerY) * 0.14;
+
+          const targetScale = isHoveringInteractive ? 1.42 : 1.0;
+          hoverScale += (targetScale - hoverScale) * 0.12;
+
+          // Draw singing-bowl click ripples
+          for (let i = singingRipples.length - 1; i >= 0; i--) {
+            const r = singingRipples[i];
+            r.radius += r.speed;
+            r.alpha = Math.max(0, (1 - r.radius / r.maxRadius) * 0.72);
+            if (r.radius >= r.maxRadius || r.alpha <= 0.01) {
+              singingRipples.splice(i, 1);
+              continue;
+            }
+            yCtx.save();
+            yCtx.strokeStyle = `rgba(228, 178, 108, ${r.alpha})`;
+            yCtx.lineWidth = r.lineWidth;
+            yCtx.beginPath();
+            yCtx.arc(r.x, r.y, r.radius, 0, Math.PI * 2);
+            yCtx.stroke();
+            yCtx.restore();
+          }
+
+          // Draw floating prana aura trail & tiny petal sparks
+          for (let i = pranaTrail.length - 1; i >= 0; i--) {
+            const p = pranaTrail[i];
+            p.x += p.vx;
+            p.y += p.vy;
+            p.angle += p.spin;
+            p.life -= p.decay;
+            if (p.life <= 0) {
+              pranaTrail.splice(i, 1);
+              continue;
+            }
+            yCtx.save();
+            yCtx.translate(p.x, p.y);
+            yCtx.rotate(p.angle);
+            const alpha = p.life * 0.72;
+            yCtx.fillStyle = `rgba(${p.color}, ${alpha})`;
+            if (p.isPetal) {
+              yCtx.beginPath();
+              yCtx.ellipse(0, 0, p.size, p.size * 0.45, 0, 0, Math.PI * 2);
+              yCtx.fill();
+            } else {
+              yCtx.beginPath();
+              yCtx.arc(0, 0, p.size * (0.4 + p.life * 0.6), 0, Math.PI * 2);
+              yCtx.fill();
+            }
+            yCtx.restore();
+          }
+
+          // Draw miniature rotating golden lotus follower
+          if (cursorVisible) {
+            drawMiniLotusFollower(followerX, followerY, t, hoverScale);
+          }
+        }
+        requestAnimationFrame(animateYogaCursor);
+      }
+
+      /* --------------------------------------------------------
+         9. ZOOM & PINCH-GESTURE PREVENTION
+            (iOS Safari, iPadOS, Android Chrome & Desktop)
+      -------------------------------------------------------- */
+      // Prevent Safari multi-touch pinch gestures
+      ['gesturestart', 'gesturechange', 'gestureend'].forEach((evtName) => {
+        document.addEventListener(evtName, (e) => {
+          e.preventDefault();
+        }, { passive: false });
+      });
+
+      // Prevent multi-touch pinch zoom on touchmove
+      document.addEventListener('touchmove', (e) => {
+        if (e.touches && e.touches.length > 1) {
+          e.preventDefault();
+        }
+      }, { passive: false });
+
+      // Prevent double-tap zoom on rapid consecutive taps (<= 300ms)
+      let lastTouchEnd = 0;
+      document.addEventListener('touchend', (e) => {
+        const now = Date.now();
+        if (now - lastTouchEnd <= 300) {
+          e.preventDefault();
+        }
+        lastTouchEnd = now;
+      }, { passive: false });
+
+      // Prevent desktop trackpad / Ctrl+wheel zoom
+      document.addEventListener('wheel', (e) => {
+        if (e.ctrlKey || e.metaKey) {
+          e.preventDefault();
+        }
+      }, { passive: false });
+
+      // Prevent keyboard zoom shortcuts (Ctrl/Cmd + '+', '-', '=', '0')
+      document.addEventListener('keydown', (e) => {
+        if ((e.ctrlKey || e.metaKey) && ['+', '-', '=', '0'].includes(e.key)) {
+          e.preventDefault();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
